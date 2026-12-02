@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/aurora-veil.svg" width="100%" alt="Aurora Veil - Himanshu Chand"/>
+<img src="./assets/aurora_veil.svg" width="100%" alt="Aurora Veil - Himanshu Chand"/>
 
 <br/>
 
@@ -9,8 +9,7 @@
 
 <p>
   <a href="https://github.com/Himanshu-dev-Bca">GitHub</a> •
-  <a href="https://www.linkedin.com/in/himanshu-chand-11b1ba2b8/">LinkedIn</a> •
-  <a href="mailto:himanshuchand@example.com">Email</a>
+  <a href="https://www.linkedin.com/in/himanshu-chand-11b1ba2b8/">LinkedIn</a>
 </p>
 
 </div>
@@ -39,12 +38,15 @@ I'm Himanshu Chand, a Computer Applications student and developer interested in 
 ## Featured Projects
 
 ### SBECO — Product Catalogue Website
+
 A React-based product catalogue built for Super Bright Engineering Company, focused on product discovery, responsive design, and business visibility.
 
 ### ERAMR — Web Development
+
 Freelance web development work focused on building and improving web experiences.
 
 ### Heritage Quest — SIH 2026
+
 A hackathon project developed as part of the Smart India Hackathon 2026.
 
 ---
